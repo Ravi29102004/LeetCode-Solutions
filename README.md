@@ -72,6 +72,7 @@ Solutions of LeetCode Problem in C++/Java
 | ------- |
 | [0070-climbing-stairs](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -281,4 +282,8 @@ Solutions of LeetCode Problem in C++/Java
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
