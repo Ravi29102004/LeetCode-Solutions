@@ -44,6 +44,7 @@ Solutions of LeetCode Problem in C++/Java
 | [0037-sudoku-solver](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0037-sudoku-solver) |
 | [0202-happy-number](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0621-task-scheduler](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0621-task-scheduler) |
+| [2262-total-appeal-of-a-string](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -90,6 +91,7 @@ Solutions of LeetCode Problem in C++/Java
 | [0509-fibonacci-number](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [2050-parallel-courses-iii](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/2050-parallel-courses-iii) |
+| [2262-total-appeal-of-a-string](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 ## Recursion
 |  |
 | ------- |
@@ -159,6 +161,7 @@ Solutions of LeetCode Problem in C++/Java
 | [0344-reverse-string](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0844-backspace-string-compare](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2262-total-appeal-of-a-string](https://github.com/Ravi29102004/LeetCode-Solutions/tree/master/2262-total-appeal-of-a-string) |
 ## Queue
 |  |
 | ------- |
